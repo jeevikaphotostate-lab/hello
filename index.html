@@ -1,0 +1,76 @@
+<script>
+const services = [
+
+/* Aadhaar Services (10) */
+{c:"Aadhaar",n:"Aadhaar Download",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Download Aadhaar PDF.",docs:["Aadhaar Number","OTP"]},
+{c:"Aadhaar",n:"Aadhaar Update",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Update Aadhaar details.",docs:["Aadhaar","Address Proof"]},
+{c:"Aadhaar",n:"PVC Aadhaar Order",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Order PVC Aadhaar card.",docs:["Aadhaar Number"]},
+{c:"Aadhaar",n:"VID Generate",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Generate Virtual ID.",docs:["Aadhaar Number"]},
+{c:"Aadhaar",n:"Aadhaar Status Check",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Check Aadhaar status.",docs:["Enrollment ID"]},
+{c:"Aadhaar",n:"Biometric Lock",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Lock / Unlock biometric.",docs:["Aadhaar","OTP"]},
+{c:"Aadhaar",n:"Address Validation",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Validate address online.",docs:["Aadhaar"]},
+{c:"Aadhaar",n:"Mobile Email Update",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Update mobile/email.",docs:["Aadhaar"]},
+{c:"Aadhaar",n:"Aadhaar History",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"View Aadhaar update history.",docs:["Aadhaar"]},
+{c:"Aadhaar",n:"Aadhaar Verification",i:"https://img.icons8.com/color/96/aadhaar.png",desc:"Verify Aadhaar number.",docs:["Aadhaar"]},
+
+/* PAN Services (10) */
+{c:"PAN",n:"New PAN Apply",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Apply for new PAN.",docs:["Aadhaar","Photo"]},
+{c:"PAN",n:"PAN Correction",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Correct PAN details.",docs:["PAN","Aadhaar"]},
+{c:"PAN",n:"PAN Download",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Download e-PAN.",docs:["PAN Number"]},
+{c:"PAN",n:"Instant PAN",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Get instant PAN.",docs:["Aadhaar"]},
+{c:"PAN",n:"Link Aadhaar PAN",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Link Aadhaar with PAN.",docs:["PAN","Aadhaar"]},
+{c:"PAN",n:"PAN Status Check",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Track PAN status.",docs:["Ack Number"]},
+{c:"PAN",n:"PAN Reprint",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Order PAN reprint.",docs:["PAN"]},
+{c:"PAN",n:"PAN Card Lost",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Apply duplicate PAN.",docs:["PAN"]},
+{c:"PAN",n:"PAN Email Update",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Update PAN email.",docs:["PAN"]},
+{c:"PAN",n:"PAN Mobile Update",i:"https://img.icons8.com/color/96/india-pan-card.png",desc:"Update PAN mobile.",docs:["PAN"]},
+
+/* Voter Services (8) */
+{c:"Voter",n:"Voter ID Apply",i:"https://img.icons8.com/color/96/vote.png",desc:"Apply voter ID.",docs:["Aadhaar","Photo"]},
+{c:"Voter",n:"Voter ID Correction",i:"https://img.icons8.com/color/96/vote.png",desc:"Correct voter details.",docs:["Voter ID"]},
+{c:"Voter",n:"Voter ID Download",i:"https://img.icons8.com/color/96/vote.png",desc:"Download e-voter card.",docs:["Voter ID"]},
+{c:"Voter",n:"Name Change",i:"https://img.icons8.com/color/96/vote.png",desc:"Change name in voter ID.",docs:["Proof"]},
+{c:"Voter",n:"Address Change",i:"https://img.icons8.com/color/96/vote.png",desc:"Change address.",docs:["Address Proof"]},
+{c:"Voter",n:"Duplicate Voter ID",i:"https://img.icons8.com/color/96/vote.png",desc:"Apply duplicate voter ID.",docs:["Voter ID"]},
+{c:"Voter",n:"Voter Status",i:"https://img.icons8.com/color/96/vote.png",desc:"Check voter status.",docs:["Ref ID"]},
+{c:"Voter",n:"Booth Information",i:"https://img.icons8.com/color/96/vote.png",desc:"Find polling booth.",docs:["Voter ID"]},
+
+/* Health (8) */
+{c:"Health",n:"Ayushman Card",i:"https://img.icons8.com/color/96/health-card.png",desc:"Generate Ayushman card.",docs:["Aadhaar"]},
+{c:"Health",n:"ABHA Card",i:"https://img.icons8.com/color/96/health-card.png",desc:"Create ABHA ID.",docs:["Aadhaar"]},
+{c:"Health",n:"COVID Certificate",i:"https://img.icons8.com/color/96/syringe.png",desc:"Download COVID certificate.",docs:["Mobile"]},
+{c:"Health",n:"Health ID Update",i:"https://img.icons8.com/color/96/health-card.png",desc:"Update health ID.",docs:["ABHA ID"]},
+{c:"Health",n:"Hospital Search",i:"https://img.icons8.com/color/96/hospital.png",desc:"Find nearby hospitals.",docs:["None"]},
+{c:"Health",n:"Blood Bank Search",i:"https://img.icons8.com/color/96/drop-of-blood.png",desc:"Search blood banks.",docs:["None"]},
+{c:"Health",n:"Medical Insurance",i:"https://img.icons8.com/color/96/insurance.png",desc:"Apply health insurance.",docs:["Aadhaar"]},
+{c:"Health",n:"PMJAY Status",i:"https://img.icons8.com/color/96/health-card.png",desc:"Check PMJAY status.",docs:["Aadhaar"]},
+
+/* Labour (6) */
+{c:"Labour",n:"e-Shram Card",i:"https://img.icons8.com/color/96/construction-worker.png",desc:"Register worker.",docs:["Aadhaar"]},
+{c:"Labour",n:"Labour Card",i:"https://img.icons8.com/color/96/construction-worker.png",desc:"Apply labour card.",docs:["Aadhaar"]},
+{c:"Labour",n:"Skill India",i:"https://img.icons8.com/color/96/worker.png",desc:"Skill registration.",docs:["Aadhaar"]},
+{c:"Labour",n:"PF Balance",i:"https://img.icons8.com/color/96/money.png",desc:"Check PF balance.",docs:["UAN"]},
+{c:"Labour",n:"UAN Activate",i:"https://img.icons8.com/color/96/id.png",desc:"Activate UAN.",docs:["UAN"]},
+{c:"Labour",n:"ESIC Services",i:"https://img.icons8.com/color/96/hospital.png",desc:"ESIC related services.",docs:["Insurance No"]},
+
+/* Transport (8) */
+{c:"Transport",n:"Driving Licence Apply",i:"https://img.icons8.com/color/96/driving-license.png",desc:"Apply driving licence.",docs:["Aadhaar"]},
+{c:"Transport",n:"DL Download",i:"https://img.icons8.com/color/96/driving-license.png",desc:"Download DL.",docs:["DL No"]},
+{c:"Transport",n:"RC Download",i:"https://img.icons8.com/color/96/car.png",desc:"Download RC.",docs:["Vehicle No"]},
+{c:"Transport",n:"Vehicle Status",i:"https://img.icons8.com/color/96/car.png",desc:"Check vehicle details.",docs:["Vehicle No"]},
+{c:"Transport",n:"Challan Check",i:"https://img.icons8.com/color/96/ticket.png",desc:"Check traffic challan.",docs:["Vehicle No"]},
+{c:"Transport",n:"PUC Certificate",i:"https://img.icons8.com/color/96/car.png",desc:"PUC related services.",docs:["Vehicle No"]},
+{c:"Transport",n:"Address Change DL",i:"https://img.icons8.com/color/96/driving-license.png",desc:"Update DL address.",docs:["DL"]},
+{c:"Transport",n:"Duplicate DL",i:"https://img.icons8.com/color/96/driving-license.png",desc:"Apply duplicate DL.",docs:["DL"]},
+
+/* Digital / Other (10+) */
+{c:"Digital",n:"DigiLocker",i:"https://img.icons8.com/color/96/lock.png",desc:"Access digital documents.",docs:["Mobile"]},
+{c:"Digital",n:"CSC Services",i:"https://img.icons8.com/color/96/cloud.png",desc:"Common Service Center.",docs:["CSC ID"]},
+{c:"Digital",n:"UMANG App",i:"https://img.icons8.com/color/96/mobile.png",desc:"All govt services.",docs:["Mobile"]},
+{c:"Digital",n:"Cyber Crime Report",i:"https://img.icons8.com/color/96/hacker.png",desc:"Report cyber crime.",docs:["Details"]},
+{c:"Other",n:"Passport Apply",i:"https://img.icons8.com/color/96/passport.png",desc:"Apply passport.",docs:["Aadhaar"]},
+{c:"Other",n:"Ration Card",i:"https://img.icons8.com/color/96/ration-card.png",desc:"Ration services.",docs:["Aadhaar"]},
+{c:"Other",n:"RTI Online",i:"https://img.icons8.com/color/96/document.png",desc:"File RTI.",docs:["ID Proof"]},
+{c:"Other",n:"MyGov Services",i:"https://img.icons8.com/color/96/india.png",desc:"Gov initiatives.",docs:["Mobile"]}
+];
+</script>
